@@ -138,4 +138,71 @@ Error: вернется ошибка вида
 
 102 - не достаточно продукта
 
+## account/register
+
+Регистрация
+
+Post
+
+Authorization: false
+
+Body:
+```
+email:samsonenkoit@hotm1ail.com
+password:Smvmiwa89_
+confirmpassword:Smvmiwa89_
+```
+
+Response:
+
+Success:
+
+HttpStatus 200 (Ok)
+
+Error:
+
+```
+{
+  "Password": [
+    "The Password must be at least 6 and at max 100 characters long."
+  ]
+}
+```
+
+##place/info/{id}
+
+Получение информации о заведении
+
+Get
+
+Authorization: true
+
+Response:
+```
+{
+  "place": {
+    "id": 2,
+    "name": "1",
+    "latitude": 54.984987,
+    "longitude": 73.375703,
+    "address": "volov",
+    "contact": "tinto@gmail.com",
+    "logoUrl": "http://extraimago.com/images/2016/09/09/efa85030f2796e918c8a72cf49ade92e.jpg",
+    "viewUrl": "http://extraimago.com/images/2016/09/09/efa85030f2796e918c8a72cf49ade92e.jpg"
+  },
+  "offers": [
+    {
+      "price": 11,
+      "isActive": true,
+      "availableAmount": 3,
+      "id": 2,
+      "placeId": 2,
+      "title": "Test offer1",
+      "description": "Test offer1",
+      "logoUrl": null
+    }
+  ]
+}
+```
+
 ***
